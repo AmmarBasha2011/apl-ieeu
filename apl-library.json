@@ -1,20 +1,20 @@
 {
-  "name": "ieeu",
-  "package": "ieeU",
-  "version": "1.0.0",
-  "title": "مكتبة ieeu — مكتبة ieeU للغة APL للغة APL",
-  "description": "مكتبة ieeU للغة APL. كلمات عربية للغة APL تلف حزمة ieeU.",
-  "entry": "ieeu_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ieeU"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ieeu"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ieeu"
+ "name": "ieeu",
+ "package": "ieeU",
+ "version": "1.0.0",
+ "title": "مكتبة ieeu للغة APL",
+ "description": "مكتبة ieeU للغة APL. كلمات عربية للغة APL تلف حزمة ieeU.",
+ "entry": "ieeu_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ieeU"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ieeu"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ieeu"
 }
